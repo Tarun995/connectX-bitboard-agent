@@ -879,7 +879,7 @@ def _lookup_book(board, rows, cols, mark, n_moves):
 # ==============================================================================
 
 def act(observation, configuration):
-    global _t_start, _tt_key, _tt_val, _killers, _history
+    global _t_start
 
     rows   = configuration.rows
     cols   = configuration.columns
